@@ -1,26 +1,32 @@
-# Install NEXUM v0.5
+<div dir="rtl" lang="fa">
 
-## Requirements
+# نصب و اولین استفاده از نکسیوم ۰٫۵
 
-Use a host that supports folder-based [Agent Skills](https://agentskills.io/specification), explicit skill invocation and local references. The package has no project runtime, package dependencies, startup service or API key of its own. The host may require its own sign-in or model connection.
+[صفحهٔ اصلی](README.md) · [English installation guide](INSTALL-en.md)
 
-## Codex
+برای نصب به میزبانی نیاز دارید که از [استاندارد Agent Skills](https://agentskills.io/specification)، فراخوانی مهارت و خواندن فایل‌های مرجع کنار آن پشتیبانی کند. خود بسته وابستگی نرم‌افزاری، سرویس مستقل یا کلید API ندارد؛ میزبان ممکن است حساب یا اتصال مدل جداگانه بخواهد.
 
-1. Download [NEXUM-v0.5-Skill.zip](releases/NEXUM-v0.5-Skill.zip) and extract it. Keep the folder `nexum-software-delivery-acceptance` intact, including `SKILL.md` and `references/`.
-2. Copy that folder into the workspace's `.agents/skills/` or your user-home `.agents/skills/`. On Windows the user location is `%USERPROFILE%\.agents\skills\`. Do not leave two versions of the same Skill active in a single workspace.
-3. Open a new Codex session for that workspace (restart if the host does not pick up the new folder). In a host supporting explicit invocation, call `$nexum-software-delivery-acceptance`.
+## نصب روی Codex
 
-See [Codex Skills documentation](https://developers.openai.com/codex/skills) for host-specific setup. Other hosts may use a different folder or import flow. This package does not claim native import in every ChatGPT interface.
+۱. [بستهٔ ZIP نسخهٔ ۰٫۵](https://github.com/aliahmadilegal-oss/NEXUM/releases/download/v0.5/NEXUM-v0.5-Skill.zip) را دریافت و باز کنید. پوشهٔ `nexum-software-delivery-acceptance` را همراه با `SKILL.md` و پوشهٔ `references/` دست‌نخورده نگه دارید.  
+۲. پوشهٔ کامل را در `.agents/skills/` پروژه یا پوشهٔ خانگی حساب خود کپی کنید. مسیر خانگی در ویندوز: `%USERPROFILE%\.agents\skills\`. دو نسخه از همین مهارت را هم‌زمان در یک محیط فعال نگذارید.  
+۳. یک جلسهٔ جدید Codex برای پروژه باز کنید؛ اگر مهارت ظاهر نشد، میزبان را دوباره راه‌اندازی کنید. سپس آن را با `$nexum-software-delivery-acceptance` فراخوانی کنید.
 
-## First check
+[مستندات رسمی مهارت‌های Codex](https://developers.openai.com/codex/skills) جزئیات مسیر و فراخوانی را توضیح می‌دهد. مسیر نصب در میزبان‌های دیگر می‌تواند فرق کند. پشتیبانی همهٔ محیط‌های ChatGPT از نصب بومی این بسته تأیید نشده است.
+
+## اولین تمرین: تحویل بتا در برابر پذیرش نهایی
+
+مهارت را با ورودی فرضی زیر فراخوانی کنید:
 
 ```text
 $nexum-software-delivery-acceptance
-بتا تحویل شده و شرط قسط بتا فقط تحویل است. پرداخت مانده به پذیرش
-نهایی وابسته است و آزمون یکپارچه مردود شده. وضعیت دو قسط، مدارک
-لازم و یک اصلاح قابل درج را جدا بنویس.
+نسخهٔ بتا تحویل شده و در قرارداد شرط قسط بتا فقط تحویل است.
+مانده به پذیرش نهایی وابسته است و آزمون یکپارچه مردود شده.
+وضعیت دو قسط، مدارک لازم و یک اصلاح قابل درج را جدا بنویس.
 ```
 
-Look for two separate milestone outcomes and a distinction between entitlement and payment. The result should not convert beta delivery into product acceptance or assume that either amount has been paid.
+خروجی باید دو قسط را جدا بررسی کند. تحقق شرط تحویل برای قسط بتا به معنای پرداخت آن نیست؛ مردودی آزمون هم نباید به‌عنوان پذیرش نهایی گزارش شود. این یک چک دستی برای خواندن خروجی است، نه آزمون تضمین کیفیت مدل.
 
-For a confidential document, first verify both your authorization to use it and the host's data-handling settings.
+برای تمرین بعدی، [نمونهٔ بن‌بست پذیرش](examples/02-dependencies-fa.md) را بخوانید. قبل از وارد کردن قرارداد واقعی، مجوز استفاده و رویهٔ حفاظت دادهٔ میزبان را بررسی کنید.
+
+</div>

@@ -1,48 +1,44 @@
-<div align="center">
-  <img src="assets/nexum-hero.svg" alt="NEXUM · AI Contract Engineering · Engineering Contracts, Beyond Drafting." width="960" />
+<div dir="rtl" lang="fa">
+
+# نکسیوم (NEXUM AI) | مهندسی قرارداد با هوش مصنوعی
+
+**نسخهٔ ۰٫۵: مهندسی قراردادهای توسعهٔ نرم‌افزار با تمرکز بر حقوق ایران**
+
+نکسیوم یک مهارت قابل نصب (Agent Skill) برای **تحلیل و طراحی قرارداد توسعهٔ نرم‌افزار** است. به تیم حقوقی و تیم فنی کمک می‌کند بفهمند هر تعهد چه زمانی فعال می‌شود، چه مدرکی برای احراز آن لازم است و کدام بند یا پیوست باید اصلاح شود.
+
+**بنیان‌گذار: علی احمدی (Ali Ahmadi)، بنیان‌گذار و معمار مهندسی حقوق**
+
+[راهنمای نصب و اولین تمرین](INSTALL.md) · [دریافت بستهٔ نسخهٔ ۰٫۵](https://github.com/aliahmadilegal-oss/NEXUM/releases/download/v0.5/NEXUM-v0.5-Skill.zip) · [English overview](README-en.md) · [تاریخچهٔ نسخه](CHANGELOG.md)
+
+## نکسیوم چه مسئله‌ای را حل می‌کند؟
+
+فرض کنید قرارداد می‌گوید پذیرش نهایی فقط بعد از آزمون کاربر (UAT) انجام شود. برای انجام آزمون، راهنمای استقرار لازم است؛ اما همان راهنما قرار است بعد از پذیرش تحویل شود. نکسیوم وابستگی را تا بندهای منشأ دنبال می‌کند، می‌گوید کدام مدرک یا اصلاحیه نتیجه را عوض می‌کند و بازنویسی محدودی پیشنهاد می‌دهد: راهنمای لازم برای آزمون قبل از آزمون تحویل شود، اما راهنمای نهایی و شروط پرداخت مسیر مستقل خود را داشته باشند.
+
+### دامنهٔ نسخهٔ ۰٫۵
+
+- **تحلیل قرارداد و استدلال قراردادی (Contract Reasoning):** تفکیک تحویل و تأیید اسپرینت از پذیرش نهایی؛ بررسی رد مستند، رفع نقص و بازآزمایی. استفاده از نرم‌افزار، شروع اشتراک و آغاز ضمانت لزوماً همان رویداد پذیرش نیستند.
+- **معماری قرارداد و مهندسی ریسک (Contract Architecture &amp; Risk Engineering):** تطبیق قرارداد مادر، شرح خدمات و پیوست‌ها؛ بررسی تقدم سند، تغییرات کارفرما، موعد ثابت در برابر مهلت وابسته به رخداد، و شروط پرداخت، نگهداشت وجه و مبلغ بی‌اختلاف.
+- **مهندسی دانش حقوقی (Legal Knowledge Engineering):** تفکیک متن و مستندات قرارداد از استنباط و مبنای حقوقی. اگر پیوست، اختیار امضا یا صورت‌جلسه ارائه نشده باشد، نتیجهٔ وابسته به آن قطعی گزارش نمی‌شود.
+- **طراحی تطبیقی و توضیح بصری (Comparative Contract Design &amp; Visual Legal Intelligence):** پیشنهاد بند یا فرم کاری برای تحویل، پذیرش و اعلام نقص؛ استفاده از الگوهای تطبیقی برای طراحی، نه به‌عنوان حکم حقوق ایران. برای توضیح نتیجه، در صورت نیاز از خط زمانی، نمودار وابستگی یا جدول کوتاه استفاده می‌شود.
+
+## از کجا شروع کنم؟
+
+۱. [تحلیل قرارداد پیچیدهٔ توسعهٔ نرم‌افزار](examples/01-complex-agreement-fa.md): یک مسئلهٔ چندبندی را از شواهد تا تصمیم دنبال کنید.  
+۲. [تشخیص تعارض و بن‌بست پذیرش](examples/02-dependencies-fa.md): ببینید چرا جدیدتر بودن یک پیوست به‌تنهایی برتری آن را ثابت نمی‌کند.  
+۳. [بازطراحی سازوکار پذیرش با نمودار](examples/03-redesign-fa.md): نمونهٔ تبدیل یک بند مبهم به روند قابل اجرا را بخوانید.
+
+همهٔ نمونه‌ها فرضی‌اند و نتیجهٔ تضمینی یا خروجی اجرای یک موتور مستقل نیستند. اگر می‌خواهید خودتان امتحان کنید، [مهارت را نصب کنید و ورودی آزمایشی راهنما را اجرا کنید](INSTALL.md).
+
+## پرسش‌های رایج
+
+**نکسیوم برای چه کسانی است؟** برای وکلا، مشاوران و مدیران حقوقی فناوری، کارشناسان قراردادها، تیم‌های نرم‌افزاری و استارتاپ‌ها، کارفرما و پیمانکار فناوری، و دانشجویان و پژوهشگران مهندسی حقوق.
+
+**آیا نکسیوم یک ربات مستقل تحلیل قرارداد یا قرارداد‌نویسی است؟** این نسخه به‌صورت مهارت برای میزبان سازگار با Agent Skills منتشر شده است. می‌تواند در تحلیل بند موجود یا طراحی و بازنویسی سازوکارهای تحت پوشش کمک کند. این انتشار شامل بات تلگرام، اپلیکیشن مستقل یا موتور قطعی استدلال نیست.
+
+**نکسیوم جای بررسی حقوقی را می‌گیرد؟** خیر. نتیجه به مدل، متن و شواهد ورودی وابسته است. قبل از اتکا، متن حاکم، استناد، محاسبه و پیشنهاد را بررسی کنید. قرارداد محرمانه را فقط در محیطی وارد کنید که اجازهٔ استفاده و شرایط حفاظت دادهٔ آن را بررسی کرده‌اید.
+
+[مجوز پروژه (MIT)](LICENSE) به منابع اشخاص ثالث که به آن‌ها ارجاع شده تسری ندارد.
+
+*Engineering Contracts, Beyond Drafting.*
+
 </div>
-
-# NEXUM v0.5 — Software Contract Engineering
-
-**Engineering Contracts, Beyond Drafting.**
-
-NEXUM is an AI contract engineering product delivered as a portable Agent Skill. It helps legal and delivery teams design and review the rules that govern acceptance, defect correction and milestone payment in software development agreements. Its primary focus is Persian-language agreements and Iranian law. Comparative materials inform design choices without being treated as Iranian law.
-
-**Founder: Ali Ahmadi · Founder & Legal Engineering Architect**
-
-[فارسی](README-fa.md) · [Installation](INSTALL.md) · [Download v0.5 Skill ZIP](releases/NEXUM-v0.5-Skill.zip) · [Changelog](CHANGELOG.md)
-
-## From contract text to an operational decision
-
-A contract may say that delivery triggers payment, while its annex requires acceptance after testing. NEXUM separates the events, identifies the governing provisions, records what is proved and what is missing, and proposes how to make the dependencies explicit. It preserves the difference between an unproved fact and an event that did not happen.
-
-| Discipline | What it contributes |
-| --- | --- |
-| Legal Knowledge Engineering | Connects relevant legal sources to decision rules and distinguishes legislation, case-specific reasoning and comparative material. |
-| Contract Reasoning | Traces how an event, deadline or exception affects an obligation. |
-| Contract Architecture | Maps the relationship between master agreement, statement of work, acceptance criteria and milestone terms. |
-| Risk Engineering | Flags blocked tests, mismatched evidence, ambiguous triggers and payment dependencies; identifies the evidence needed to resolve them. |
-| Comparative Contract Design | Adapts useful patterns, such as separate sprint approval and release acceptance, without importing foreign rules. |
-| Visual Legal Intelligence | Uses compact timelines, dependency diagrams or decision tables when they make the contract easier to reason about. |
-
-## What v0.5 covers
-
-- Review delivery readiness, UAT, documented rejection, cure and retesting.
-- Separate approval of an increment from integrated product acceptance, and distinguish operational use, subscription, warranty and payment triggers.
-- Check fixed dates against event-based deadlines, scope-change authority and document precedence.
-- Analyze disputed, undisputed and retained amounts when the relevant contractual conditions are available.
-- Draft targeted clauses or working forms for delivery, acceptance, objections and evidence.
-
-## Worked examples
-
-1. [A complex software development agreement](examples/01-complex-agreement-fa.md)
-2. [Conflicting obligations and a blocked dependency](examples/02-dependencies-fa.md)
-3. [Redesigning an acceptance mechanism, with a visual explanation](examples/03-redesign-fa.md)
-
-All three use fictional parties and facts. They illustrate the kind of analysis the Skill supports; they are not performance guarantees.
-
-## Use and limitations
-
-Install in an Agent Skills-compatible host that can load the packaged references. This release is a Skill, not a standalone application, legal database or deterministic reasoning engine. Model output can vary and can be wrong. Verify governing text, sources, calculations and remedies with a qualified professional before relying on the output. Do not upload confidential contracts to a host unless your permissions and data-handling requirements allow it.
-
-External references are cited or discussed; linking does not grant rights in the cited material or imply endorsement.
