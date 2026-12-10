@@ -8,7 +8,7 @@
 
 **بنیان‌گذار: علی احمدی (Ali Ahmadi)، بنیان‌گذار و معمار مهندسی حقوق**
 
-[راهنمای نصب و اولین تمرین](INSTALL.md) · [دریافت بستهٔ نسخهٔ ۰٫۵](https://github.com/aliahmadilegal-oss/NEXUM/releases/download/v0.5/NEXUM-v0.5-Skill.zip) · [English overview](README-en.md) · [تاریخچهٔ نسخه](CHANGELOG.md)
+[وب‌سایت نکسیوم](https://aliahmadilegal-oss.github.io/NEXUM/) · [راهنمای نصب و اولین تمرین](INSTALL.md) · [دریافت بستهٔ نسخهٔ ۰٫۵](https://github.com/aliahmadilegal-oss/NEXUM/releases/download/v0.5/NEXUM-v0.5-Skill.zip) · [English overview](README-en.md) · [تاریخچهٔ نسخه](CHANGELOG.md)
 
 ## نکسیوم چه مسئله‌ای را حل می‌کند؟
 
